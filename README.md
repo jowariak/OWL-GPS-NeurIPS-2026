@@ -5,7 +5,7 @@
 **NeurIPS 2026** · Jowaria Khan, Anindya Sarkar, Yevgeniy Vorobeychik, Elizabeth Bondi-Kelly
 
 
-[Project page](https://jowariak.github.io/OWL-GPS/) · [Paper](https://jowariak.github.io/OWL-GPS/paper.pdf) · [Dataset](https://doi.org/10.7302/zzpc-2s61)
+[Project page](https://jowariak.github.io/OWL-GPS/) · [Paper](https://neurips.cc/virtual/2026/loc/atlanta/poster/156089) · [Dataset](https://doi.org/10.7302/zzpc-2s61)
 
 
 OWL-GPS studies budgeted sequential geospatial discovery under sparse
